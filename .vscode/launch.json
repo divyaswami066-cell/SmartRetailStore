@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "com.smartretail.Main",
+      "projectName": "SmartRetailStore_49820e28"
+    },
+    {
+      "type": "java",
+      "name": "Run SmartRetailStore",
+      "request": "launch",
+      "mainClass": "com.smartretail.Main",
+      "projectName": "SmartRetailStore",
+      "classpath": [
+        "${workspaceFolder}/lib/mysql-connector-j-26.10.0.jar"
+      ]
+    }
+  ]
+}

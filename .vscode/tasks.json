@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compile SmartRetailStore",
+      "type": "shell",
+      "command": "javac",
+      "args": [
+        "-encoding", "UTF-8",
+        "-cp", "${workspaceFolder}/lib/*",
+        "-d", "${workspaceFolder}/out",
+        "${workspaceFolder}/src/**/*.java"
+      ],
+      "group": "build",
+      "problemMatcher": ["$javac"]
+    },
+    {
+      "label": "Run SmartRetailStore",
+      "type": "shell",
+      "command": "java",
+      "args": [
+        "-cp", "${workspaceFolder}/out;${workspaceFolder}/lib/*",
+        "com.smartretail.Main"
+      ],
+      "dependsOn": "Compile SmartRetailStore",
+      "problemMatcher": []
+    }
+  ]
+}
